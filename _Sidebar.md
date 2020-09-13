@@ -1,4 +1,5 @@
-## [Home](https://github.com/MattRighetti/leiserson-retiming/wiki)
+## Home
+- [Main info](https://github.com/MattRighetti/leiserson-retiming/wiki)
 ## Algorithms
 - [OPT1](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT1)
 - [FEAS](https://github.com/MattRighetti/leiserson-retiming/wiki/FEAS)
