@@ -1,6 +1,11 @@
 ## Home
 - [Main info](https://github.com/MattRighetti/leiserson-retiming/wiki)
+
 ## Algorithms
 - [OPT1](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT1)
 - [FEAS](https://github.com/MattRighetti/leiserson-retiming/wiki/FEAS)
 - [OPT2](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT2)
+
+## Performance
+- OPT1
+- OPT2
