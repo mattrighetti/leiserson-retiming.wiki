@@ -8,4 +8,3 @@
 
 ## Performance
 - [Time Performance](https://github.com/MattRighetti/leiserson-retiming/wiki/Time-Performance)
-- OPT2
