@@ -8,7 +8,7 @@ Given a synchronous circuit ![graph_prop] and a desired clock period ![c], this 
     3. For eachv suchthat ![deltaVC], set ![deltaVR]
 3. Run Algorithm CP on the circuit ![G_r]. If ![clock_up_c], then no feasible retiming exists. Otherwise, _r_ is the desired retiming.
 
-[See in code](https://github.com/MattRighetti/leiserson-retiming/blob/6875912dda4f6fdf997e855bdd7bd59165c6deae/algorithms/binary_search/strategies.py#L11)
+[See in code](https://github.com/MattRighetti/leiserson-retiming/blob/6875912dda4f6fdf997e855bdd7bd59165c6deae/algorithms/binary_search/strategies.py#L11-L39)
 
 ### Time Complexity
 ![feas_time_complex]
