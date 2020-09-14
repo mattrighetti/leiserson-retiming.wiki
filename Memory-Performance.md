@@ -1,0 +1,1 @@
+Memory profiling has been captured with the help of [memory_profiler](https://pypi.org/project/memory-profiler/) package
