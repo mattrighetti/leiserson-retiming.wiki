@@ -5,6 +5,8 @@ Given a synchronous circuit ![graph_prop], this algorithm determines a retiming 
 2. Sort the element sin the range of _D_.
 3. Binary search among the elements _D(u, v)_ for the minimum achievable clock period. To test whether each potential clock period _c_ is feasible, apply the Bellman-Ford algorithm to determine whether the conditions in theorem 7 can be satisfied.
 
+[See in code](https://github.com/MattRighetti/leiserson-retiming/blob/6875912dda4f6fdf997e855bdd7bd59165c6deae/algorithms/retiming/strategies.py#L10)
+
 ### Time Complexity
 ![opt1_time_complex]
 
