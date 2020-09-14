@@ -7,8 +7,7 @@ Retiming can be used to transform a given synchronous circuit into a more effici
 The problem of determining an equivalent retimed circuit with minimum state (total number of registers) is polynomial-time solvable.
 
 # Tools used
-This library makes heavy usage of the
+This library makes heavy usage of these libraries listed below
 - [NetworkX library](https://networkx.github.io)
 - [NumPy](https://numpy.org)
 - [PyTest](https://docs.pytest.org/en/stable/)
-
