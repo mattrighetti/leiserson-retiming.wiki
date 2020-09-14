@@ -8,6 +8,6 @@ The problem of determining an equivalent retimed circuit with minimum state (tot
 
 # Tools used
 This library makes heavy usage of these libraries listed below
-- [NetworkX library](https://networkx.github.io)
+- [NetworkX](https://networkx.github.io)
 - [NumPy](https://numpy.org)
 - [PyTest](https://docs.pytest.org/en/stable/)
