@@ -1,3 +1,6 @@
+### WD
+![wd_node_performance](https://i.imgur.com/rtQxnFy.png)
+
 ### OPT1 vs OPT2
 ![node_performance](https://i.imgur.com/uKuwE0h.png)
 
