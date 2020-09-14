@@ -13,3 +13,4 @@
 
 ## About
 - [Testing](https://github.com/MattRighetti/leiserson-retiming/wiki/Testing)
+- [Usage](https://github.com/MattRighetti/leiserson-retiming/wiki/Usage)
