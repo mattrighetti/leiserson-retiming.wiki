@@ -10,4 +10,5 @@ The problem of determining an equivalent retimed circuit with minimum state (tot
 This library makes heavy usage of the
 - [NetworkX library](https://networkx.github.io)
 - [NumPy](https://numpy.org)
+- [PyTest](https://docs.pytest.org/en/stable/)
 
