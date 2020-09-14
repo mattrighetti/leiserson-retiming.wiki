@@ -6,4 +6,4 @@ The [WD algorithm](https://github.com/MattRighetti/leiserson-retiming/wiki/WD) i
 ### OPT1 vs OPT2
 ![node_performance](https://i.imgur.com/uKuwE0h.png)
 
-These results show that OPT1 performs better, that is because the Bellman-Ford algorithm runs on a C++ library linked to Python while OPT2 has been completely implemented using Python code
+In this case [OPT1](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT2) performs better than [OPT2](https://github.com/MattRighetti/leiserson-retiming/wiki/W2), that is because the _Bellman-Ford_ algorithm that can be found in the NetworkX library is linked to a C++ library that makes it a lot faster than the Python implementation of OPT2 which introduces a noticeable overhead that reflects on worse time performance.
