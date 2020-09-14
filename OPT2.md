@@ -3,7 +3,7 @@ Given a synchronous circuit ![graph_prop], this algorithm determines a retiming 
 
 Run algorithm [OPT1](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT1) using algorithm [FEAS](https://github.com/MattRighetti/leiserson-retiming/wiki/FEAS) in step 3, rather than Bellman-Ford algorithm, to test whether each potential clock period _c_ is feasible.
 
-[See in code](https://github.com/MattRighetti/leiserson-retiming/blob/6875912dda4f6fdf997e855bdd7bd59165c6deae/algorithms/retiming/strategies.py#L37)
+[See in code](https://github.com/MattRighetti/leiserson-retiming/blob/6875912dda4f6fdf997e855bdd7bd59165c6deae/algorithms/retiming/strategies.py#L37-L64)
 
 ### Time Complexity
 ![opt2_time_complex]
