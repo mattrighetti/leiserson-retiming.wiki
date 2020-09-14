@@ -5,6 +5,9 @@ Given a synchronous circuit ![graph_prop],this algorithm computes ![wuv] and ![d
 2. Using the weighting from step 1, compute the weight of the shortest path joining each connected pair of vertices by solving an all-pairs shortest-paths algorithm (Floyd-Warshall performs best in dense graphs)
 3. For each shortest-path weight ![pair2] between two vertices u and v, set ![formula1] and ![formula2]
 
+### Time complexity
+![time_complexity](https://render.githubusercontent.com/render/math?math=\theta(n^3))
+
 [graph_prop]:https://render.githubusercontent.com/render/math?math=G=<V,E,d,w>
 [wuv]:https://render.githubusercontent.com/render/math?math=W(u,v)
 [duv]:https://render.githubusercontent.com/render/math?math=D(u,v)
