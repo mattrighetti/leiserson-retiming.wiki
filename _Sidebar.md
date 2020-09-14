@@ -7,5 +7,5 @@
 - [OPT2](https://github.com/MattRighetti/leiserson-retiming/wiki/OPT2)
 
 ## Performance
-- OPT1
+- [Time Performance](https://github.com/MattRighetti/leiserson-retiming/wiki/Performance)
 - OPT2
